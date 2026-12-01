@@ -112,4 +112,4 @@ Flutter app that turns Philippine government paperwork into a quest tracker.
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=RalphKGM&label=profile%20views&color=0d1117&style=flat-square" alt="profile views" /></p>
 
-<!-- built from profile.toml by scripts/build_readme.py. Edit profile.toml, not this file. refreshed: 2026-11 -->
+<!-- built from profile.toml by scripts/build_readme.py. Edit profile.toml, not this file. refreshed: 2026-12 -->
