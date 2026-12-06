@@ -26,7 +26,7 @@ I handle the design, implementation, and testing of my projects myself, and I us
 ### [🌤️ SolWind](https://github.com/RalphKGM/habagat-streamlit)
 Solar + wind microgrid simulator with day-ahead forecasting for three Philippine sites. CSS142 research project.
 
-<sub>Python · updated Oct 2026</sub>
+<sub>Python · updated Dec 2026</sub>
 
 </td>
 <td width="50%" valign="top">
