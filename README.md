@@ -79,7 +79,7 @@ Flutter app that turns Philippine government paperwork into a quest tracker.
 <details>
 <summary><b>📂 more public repos</b> <sub>(recently updated first)</sub></summary>
 
-- [ai3](https://github.com/RalphKGM/ai3) `Python` <sub>Nov 2026</sub>
+- [ai3](https://github.com/RalphKGM/ai3) `Python` <sub>Dec 2026</sub>
 - [duo](https://github.com/RalphKGM/duo) `JavaScript`: Claude Code + Codex CLI in one terminal. Ask once, get both answers merged, or let one agent orchestrate the other. <sub>Nov 2026</sub>
 - [rimsekai-ce-compatibility-patch](https://github.com/RalphKGM/rimsekai-ce-compatibility-patch) `C#` <sub>Oct 2026</sub>
 - [rimpy-light](https://github.com/RalphKGM/rimpy-light) `Swift` <sub>Oct 2026</sub>
